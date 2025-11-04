@@ -10,7 +10,7 @@
 #
 # It's strongly recommended that you check this file into your version control system.
 
-ActiveRecord::Schema[8.0].define(version: 2025_10_06_042706) do
+ActiveRecord::Schema[8.0].define(version: 2025_11_04_193431) do
   create_table "board_cards", force: :cascade do |t|
     t.integer "board_column_id", null: false
     t.string "resource_type", null: false
@@ -43,6 +43,7 @@ ActiveRecord::Schema[8.0].define(version: 2025_10_06_042706) do
     t.string "title"
     t.datetime "created_at", null: false
     t.datetime "updated_at", null: false
+    t.text "body"
   end
 
   add_foreign_key "board_cards", "board_columns"

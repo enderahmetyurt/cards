@@ -1,0 +1,3 @@
+<%= turbo_stream.replace @card do %>
+  <%= render "boards/card", card: @card, resource: @card.resource %>
+<% end %>
